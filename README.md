@@ -62,13 +62,13 @@ cat-click-game/
 
 ### Credits
 
-Cat illustrations were generated with AI tools and are released under CC0.
+Cat illustrations were generated with AI tools.
 
 The interaction concept was inspired by *Click Click Click* (Studio Moniker & VPRO, 2016). No code, text, or assets from that work are used, and this project is not affiliated with it.
 
 ### License
 
-The source code is released under the MIT License. The cat illustrations are dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). See the [LICENSE](LICENSE) file for details.
+This project is released under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -125,10 +125,10 @@ cat-click-game/
 
 ### 致谢
 
-猫咪插图由 AI 工具生成，以 CC0 方式发布。
+猫咪插图由 AI 工具生成。
 
 交互理念受 *Click Click Click*（Studio Moniker & VPRO，2016）启发；本项目未使用其任何代码、文字或素材，与原作无官方关联。
 
 ### 许可证
 
-源代码基于 MIT 许可证发布；猫咪插图以 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans) 方式释出至公有领域。详见 [LICENSE](LICENSE) 文件。
+本项目基于 MIT 许可证发布，详见 [LICENSE](LICENSE) 文件。
