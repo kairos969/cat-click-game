@@ -83,6 +83,6 @@ The interaction concept was inspired by *Click Click Click* (Studio Moniker & VP
 
 ## License · 许可证
 
-License terms are being finalized and will be added to this repository shortly.
+This project is released under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-许可证条款正在确认中，稍后补充。
+本项目基于 MIT 许可证发布，详见 [LICENSE](LICENSE) 文件。
