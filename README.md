@@ -68,7 +68,7 @@ The interaction concept was inspired by *Click Click Click* (Studio Moniker & VP
 
 ### License
 
-This project is released under the MIT License. See the [LICENSE](LICENSE) file for details.
+The source code is released under the MIT License. The cat illustrations are © kairos969, all rights reserved, and are not covered by the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -131,4 +131,4 @@ cat-click-game/
 
 ### 许可证
 
-本项目基于 MIT 许可证发布，详见 [LICENSE](LICENSE) 文件。
+源代码基于 MIT 许可证发布；猫咪插图 © kairos969，保留所有权利，不在 MIT 许可证覆盖范围内。详见 [LICENSE](LICENSE) 文件。
